@@ -6,8 +6,8 @@ This repository publishes the mechanical design of a 3D-printed case for the Sil
 
 - The default branch is `main`, here and in any new repository.
 - The license is CERN-OHL-S v2, matching the upstream projects. Keep [LICENSE](LICENSE) and [NOTICE](NOTICE) as they are; the copyright holder is 310weber.
-- The Onshape document is the source of truth. This repository holds its exports: STEP files in `step/`, 3MF files in `3mf/`, plain Git, no LFS.
-- Name 3MF files `silkscreen_case-<buttons>-<header>-<inserts>.3mf`, with `<buttons>` one of `all`, `left`, `right`, `one-per-side`, `power`; `<header>` one of `header`, `no-header`; `<inserts>` one of `inserts`, `no-inserts`. All 20 combinations ship.
+- The Onshape document is the source of truth. This repository holds its exports in plain Git, no LFS: STEP files in `step/`, 3MF files in `3mf/<screws>/<debug>/` (`self tapping` or `threaded inserts`; `debug port` or `no debug`).
+- Name 3MF files `silkscreen_case <version> - <screws> - <debug> - <buttons>.published.3mf`, with `<version>` the Onshape version such as `V71 (r1.0)`; `<screws>` one of `self tapping`, `threaded inserts`; `<debug>` one of `debug port`, `no debug`; `<buttons>` one of `all buttons`, `left buttons`, `right buttons`, `one-per-side buttons`, `power button only`. All 20 combinations ship.
 - 3MF files are OrcaSlicer projects with the parts assembled and no printer-specific settings.
 - Ask before committing, pushing, creating the GitHub repository, or any other change outside this folder.
 

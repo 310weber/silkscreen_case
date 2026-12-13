@@ -39,8 +39,8 @@ Each variant gets its own 3MF file. The case varies along three options:
   - Right side only.
   - One button per side.
   - Power button only.
-- With or without access to the dev header.
-- With or without heat-set inserts.
+- With or without access to the debug port.
+- Screw bosses for self-tapping screws or for threaded heat-set inserts.
 
 Every combination gets a 3MF file, for 20 variants (5 × 2 × 2).
 
@@ -48,11 +48,13 @@ Every combination gets a 3MF file, for 20 variants (5 × 2 × 2).
 
 - The default branch is `main`.
 - STEP and 3MF files go in plain Git, without Git LFS, because they are small and change rarely.
-- The repository will be published publicly on GitHub as `310weber/silkscreen_case`.
-- STEP exports go in `step/` and 3MF files go in `3mf/`.
-- Each 3MF file is named `silkscreen_case-<buttons>-<header>-<inserts>.3mf`, where:
-  - `<buttons>` is `all`, `left`, `right`, `one-per-side`, or `power`.
-  - `<header>` is `header` or `no-header`.
-  - `<inserts>` is `inserts` or `no-inserts`.
+- The repository is published publicly on GitHub as [310weber/silkscreen_case](https://github.com/310weber/silkscreen_case).
+- STEP exports go in `step/`.
+- 3MF files go in `3mf/<screws>/<debug>/`, where `<screws>` is `self tapping` or `threaded inserts`, and `<debug>` is `debug port` or `no debug`.
+- Each 3MF file is named `silkscreen_case <version> - <screws> - <debug> - <buttons>.published.3mf`, where:
+  - `<version>` is the Onshape version, such as `V71 (r1.0)`.
+  - `<screws>` is `self tapping` or `threaded inserts`.
+  - `<debug>` is `debug port` or `no debug`.
+  - `<buttons>` is `all buttons`, `left buttons`, `right buttons`, `one-per-side buttons`, or `power button only`.
 
-  For example: `silkscreen_case-left-no-header-inserts.3mf`.
+  For example: `3mf/threaded inserts/no debug/silkscreen_case V71 (r1.0) - threaded inserts - no debug - left buttons.published.3mf`.
