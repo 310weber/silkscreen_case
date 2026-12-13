@@ -1,0 +1,24 @@
+Silkscreen case — 3D-printable case for the Silkscreen e-reader (4.26-inch)
+
+Copyright © 2026 310weber.
+
+This source describes Open Hardware and is licensed under the CERN-OHL-S v2.
+
+You may redistribute and modify this source and make products using it under the
+terms of the CERN Open Hardware Licence Version 2 - Strongly Reciprocal
+(CERN-OHL-S v2, https://ohwr.org/cern_ohl_s_v2.txt; full text in ./LICENSE).
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF
+MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+Please see the CERN-OHL-S v2 for applicable conditions.
+
+Source location: https://github.com/310weber/silkscreen_case
+
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+-------------------------------------------------------------------------------
+
+This case is designed to fit the Silkscreen mainboard
+(https://github.com/iandchasse/silkscreen-pcb, CERN-OHL-S v2, © idc LLC).
+No geometry from that project or from iandchasse/silkscreen-enclosures is
+included here.
